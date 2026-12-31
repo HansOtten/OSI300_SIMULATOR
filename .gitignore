@@ -1,0 +1,8 @@
+lib/
+backup/
+*.lps
+*.exe
+*.dbg
+/OSI300SIM
+/test/ositest
+/test/*.res

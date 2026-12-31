@@ -1,0 +1,106 @@
+object fOSI300SIM: TfOSI300SIM
+  Left = 60
+  Height = 700
+  Top = 30
+  Width = 850
+  Caption = 'OSI 300 Simulator'
+  ClientHeight = 700
+  ClientWidth = 850
+  Constraints.MinHeight = 360
+  Constraints.MinWidth = 420
+  Menu = MainMenu
+  OnClose = FormClose
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnResize = FormResize
+  LCLVersion = '3.0.0.3'
+  object BoardBox: TPaintBox
+    Left = 0
+    Height = 676
+    Top = 0
+    Width = 850
+    Align = alClient
+    ParentShowHint = False
+    ShowHint = True
+    OnMouseDown = BoardBoxMouseDown
+    OnMouseMove = BoardBoxMouseMove
+    OnMouseUp = BoardBoxMouseUp
+    OnPaint = BoardBoxPaint
+  end
+  object StatusPanel: TPanel
+    Left = 0
+    Height = 24
+    Top = 676
+    Width = 850
+    Align = alBottom
+    BevelOuter = bvNone
+    ClientHeight = 24
+    ClientWidth = 850
+    Color = clBtnFace
+    ParentBackground = False
+    ParentColor = False
+    TabOrder = 0
+    object LState: TLabel
+      Left = 10
+      Height = 19
+      Top = 3
+      Width = 200
+      AutoSize = False
+      ParentColor = False
+    end
+    object LBus: TLabel
+      Left = 220
+      Height = 19
+      Top = 3
+      Width = 180
+      AutoSize = False
+      ParentColor = False
+    end
+    object LOutput: TLabel
+      Left = 410
+      Height = 19
+      Top = 3
+      Width = 420
+      AutoSize = False
+      ParentColor = False
+    end
+  end
+  object MainMenu: TMainMenu
+    Left = 40
+    Top = 40
+    object MRun: TMenuItem
+      Caption = 'Run'
+      OnClick = MRunClick
+    end
+    object MStop: TMenuItem
+      Caption = 'Stop'
+      OnClick = MStopClick
+    end
+    object MDebugger: TMenuItem
+      Caption = 'Debugger'
+      OnClick = MDebuggerClick
+    end
+    object MHelp: TMenuItem
+      Caption = 'Help'
+      object MHelpText: TMenuItem
+        Caption = 'How to use the OSI 300'
+        OnClick = MHelpTextClick
+      end
+      object MWebsite: TMenuItem
+        Caption = 'OSI 300 on the website'
+        OnClick = MWebsiteClick
+      end
+      object MAbout: TMenuItem
+        Caption = 'About'
+        OnClick = MAboutClick
+      end
+    end
+  end
+  object ClockTimer: TTimer
+    Enabled = False
+    Interval = 15
+    OnTimer = ClockTimerTimer
+    Left = 120
+    Top = 40
+  end
+end
