@@ -47,4 +47,6 @@ Only for the OSI 300: uosi300 (hardware), uboard (photo, switches, LEDs), umaino
 
 Photo of the OSI 300: Commodore Z, 2025, https://www.commodorez.com/osi.html#300
 
+See [http://retro.hansotten.nl](http://retro.hansotten.nl/6502-sbc/osi-300-trainer/) for information on the OSI 300 trainer
+
 MIT License, Copyright (c) 2026 Hans Otten. The license is not for the photo.
